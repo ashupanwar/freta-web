@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Freta — Learn Guitar the Fun Way</title>
+  <meta name="description" content="Freta is the guitar learning app that makes practice feel like play. Interactive fretboard, bite-size chord lessons, dexterity drills, ear training, and streaks that keep you coming back." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/freta-logo-512.png" />
+  <meta property="og:title" content="Freta — Learn Guitar the Fun Way" />
+  <meta property="og:description" content="Bite-size guitar lessons, drills, and ear training that make practice feel like play." />
+  <meta property="og:image" content="assets/freta-logo-512.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/favicon.png" alt="Freta app icon" />
+        freta
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#path">Lessons</a>
+        <a href="#pro">Pro</a>
+        <a class="btn btn-green" style="padding: 9px 20px; font-size: 0.9rem;" href="#download">Get the app</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="download">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-badge">🎸 Now on iPhone</span>
+        <h1>Learn guitar.<br />Keep the <span class="hl-green">streak</span>.<br />Skip the <span class="hl-purple">boring</span> part.</h1>
+        <p class="lede">Freta turns guitar practice into a game — bite-size chord lessons, finger-twisting drills, and ear training on an interactive fretboard you can actually touch.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-green" href="#">&#63743; Download on the App Store</a>
+          <a class="btn btn-outline" href="#features">See what's inside</a>
+        </div>
+        <p class="hero-note">Free to start · No guitar theory degree required</p>
+      </div>
+      <div class="hero-art">
+        <img src="assets/freta-logo-512.png" alt="The Freta app icon — a cartoon hand fretting a chord on a guitar headstock" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features">
+    <div class="container">
+      <span class="section-kicker icon-purple">What's inside</span>
+      <h2 class="section-title">Practice that doesn't feel like practice</h2>
+      <p class="section-sub">Five minutes a day on a fretboard that lives in your pocket. Every tap, drill, and quiz nudges your fingers (and ears) a little closer to actually playing.</p>
+
+      <div class="feature-grid">
+        <div class="card">
+          <div class="icon icon-green">🎯</div>
+          <h3>Touch-real fretboard</h3>
+          <p>Fret chords with your fingertips on a beautifully rendered fretboard. Freta checks your shape in real time and tells you exactly which finger is off.</p>
+        </div>
+        <div class="card">
+          <div class="icon icon-purple">🗺️</div>
+          <h3>A path, not a pile</h3>
+          <p>Chords unlock one node at a time along a colorful lesson path — from your first open major to jazzy 7ths — so you always know what's next.</p>
+        </div>
+        <div class="card">
+          <div class="icon icon-orange">🕷️</div>
+          <h3>Dexterity drills</h3>
+          <p>Spider, chromatic, anchor, hop, quad, and stretch drills build finger independence and speed. Chase your best time and beat accuracy.</p>
+        </div>
+        <div class="card">
+          <div class="icon icon-blue">👂</div>
+          <h3>Ear training</h3>
+          <p>Play By Ear, Guess the Chord, and Note Recall quizzes train you to hear what you play — spaced review brings back the ones you fumble.</p>
+        </div>
+        <div class="card">
+          <div class="icon icon-pink">📈</div>
+          <h3>Insights &amp; trends</h3>
+          <p>See your time-per-chord shrink, your transitions speed up, and your accuracy climb — with charts that make progress impossible to miss.</p>
+        </div>
+        <div class="card">
+          <div class="icon icon-red">🔥</div>
+          <h3>Streaks &amp; XP</h3>
+          <p>Daily streaks, XP, and ranks keep you showing up. Build custom routines or explore chord progressions when you want to freestyle.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lesson path -->
+  <section id="path" style="padding-top: 0;">
+    <div class="container center">
+      <span class="section-kicker icon-green" style="color:#10310a;">The lesson path</span>
+      <h2 class="section-title">From first strum to seventh heaven</h2>
+      <p class="section-sub">Each chapter has its own color, its own chords, and its own boss-level transition challenges. Finish one, unlock the next.</p>
+      <div class="path-strip" style="justify-content: center;">
+        <span class="chip chip-green">Open Major</span>
+        <span class="chip chip-purple">Open Minor</span>
+        <span class="chip chip-blue">Dominant 7</span>
+        <span class="chip chip-pink">Major 7</span>
+        <span class="chip chip-red">Suspended</span>
+        <span class="chip chip-orange">Minor 7</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ranks -->
+  <section style="padding-top: 0;">
+    <div class="container center">
+      <span class="section-kicker icon-orange">Level up</span>
+      <h2 class="section-title">Climb the ranks</h2>
+      <p class="section-sub">Every lesson, drill, and quiz earns XP. Where are you on the ladder?</p>
+      <div class="ranks">
+        <div class="rank"><div class="emoji">🌱</div><h4 style="color: var(--green);">Fretling</h4><span>Everyone starts here</span></div>
+        <div class="rank"><div class="emoji">🎶</div><h4 style="color: #4fd1c5;">Jammer</h4><span>Finding the groove</span></div>
+        <div class="rank"><div class="emoji">⚡</div><h4 style="color: var(--purple);">Shredder</h4><span>Fingers of fury</span></div>
+        <div class="rank"><div class="emoji">🎼</div><h4 style="color: var(--orange);">Virtuoso</h4><span>Seriously smooth</span></div>
+        <div class="rank"><div class="emoji">👑</div><h4 style="color: #f5c542;">Hendrix</h4><span>The summit</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pro -->
+  <section id="pro" style="padding-top: 0;">
+    <div class="container">
+      <div class="pro">
+        <span class="section-kicker icon-purple">Freta Pro</span>
+        <h2 class="section-title">Go Pro when you're hooked</h2>
+        <p class="section-sub" style="margin: 0 auto;">Start free. Upgrade to unlock the full lesson path, unlimited custom routines, and every drill variant.</p>
+        <div class="price-row">
+          <div class="price-card">
+            <div class="amount">$4.99<small>/mo</small></div>
+            <div class="per">billed monthly</div>
+          </div>
+          <div class="price-card best">
+            <span class="tag">BEST VALUE · 2 MONTHS FREE</span>
+            <div class="amount">$49.99<small>/yr</small></div>
+            <div class="per">billed annually</div>
+          </div>
+        </div>
+        <p class="pro-note">Auto-renewing subscription through the App Store. Cancel anytime in Settings.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="cta-final" style="padding-top: 0;">
+    <div class="container">
+      <h2 class="section-title">Your fingers won't train themselves</h2>
+      <p class="section-sub" style="margin: 0 auto 30px;">Grab your phone, grab your guitar, and let's make some noise.</p>
+      <a class="btn btn-green" href="#download">&#63743; Download Freta</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Panvoir · Freta 🎸 Made with love (and calluses)</span>
+      <nav>
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="mailto:fretaapp@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

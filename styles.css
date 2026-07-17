@@ -549,6 +549,81 @@ footer {
 .callout.purple { border-left-color: var(--purple); }
 
 /* --------------------------------------------------------------------------
+   Contact page
+   -------------------------------------------------------------------------- */
+.contact-card {
+  background: var(--surface);
+  border: 2px solid #3a3a3a;
+  border-radius: var(--radius);
+  box-shadow: 0 5px 0 #1c1c1c;
+  padding: 32px 30px;
+  margin: 28px 0 24px;
+  text-align: center;
+}
+
+.contact-label {
+  display: block;
+  font-weight: 800;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.contact-email-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.contact-email {
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--text);
+  user-select: all;
+}
+
+.copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: inherit;
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: var(--text);
+  background: var(--surface-light);
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 3px 0 #1c1c1c;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: transform 0.08s ease, box-shadow 0.08s ease, background 0.15s ease;
+}
+
+.copy-btn:hover { background: #474747; }
+
+.copy-btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 0 0 transparent;
+}
+
+.copy-btn.copied {
+  background: var(--green);
+  color: #10310a;
+  box-shadow: 0 3px 0 var(--green-dark);
+}
+
+.contact-mail-btn { display: inline-block; }
+
+.legal-body .contact-mail-btn,
+.legal-body .contact-mail-btn:hover { color: #10310a; }
+
+/* --------------------------------------------------------------------------
    Responsive
    -------------------------------------------------------------------------- */
 @media (max-width: 860px) {
